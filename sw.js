@@ -1,9 +1,10 @@
 /* 그때우리 (ThenUs) — installable offline shell (own service worker, scope ./) */
-const CACHE = "thenus-v1";
+const CACHE = "thenus-v3";
 const CORE = [
   "./",
   "./index.html",
   "./manifest.json",
+  "./pwa-install.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon-180.png"

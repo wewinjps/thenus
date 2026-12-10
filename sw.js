@@ -1,5 +1,5 @@
 /* 그때우리 (ThenUs) — installable offline shell (own service worker, scope ./) */
-const CACHE = "thenus-v9";
+const CACHE = "thenus-v10";
 const CORE = [
   "./",
   "./index.html",

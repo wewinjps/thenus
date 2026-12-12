@@ -1737,6 +1737,12 @@ html[data-theme="dark"] .sy-modal .sy-dialog,
 html[data-theme="dark"] .sy-modal .sy-dhead{background:#FFFCF6!important;color:#3A2C22!important}
 
 </style>
+<link rel="manifest" href="manifest.json?v=20261212">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg?v=20261212">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=20261212">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=20261212">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png?v=20261212">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png?v=20261212">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -4217,10 +4223,10 @@ document.addEventListener('keydown', e => {
   applyTheme();
   updateBadge();
   const fav = document.createElement('link');
-  fav.rel = 'icon'; fav.type = 'image/svg+xml'; fav.href = 'img/logo.svg';
+  fav.rel = 'icon'; fav.type = 'image/svg+xml'; fav.href = 'icons/icon.svg?v=20261212';
   document.head.appendChild(fav);
   const touch = document.createElement('link');
-  touch.rel = 'apple-touch-icon'; touch.href = 'img/logo.svg';
+  touch.rel = 'apple-touch-icon'; touch.href = 'icons/apple-touch-icon-180.png?v=20261212';
   document.head.appendChild(touch);
   state.visit = visit();
   renderHome();

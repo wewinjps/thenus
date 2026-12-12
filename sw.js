@@ -1,5 +1,5 @@
 /* 그때우리 (ThenUs) — installable offline shell (own service worker, scope ./) */
-const CACHE = "thenus-v14-i1212d";
+const CACHE = "thenus-v15-i1212d";
 const CORE = [
   "./icon-install.js",
   "./",
@@ -24,7 +24,8 @@ self.addEventListener("install", function (event) {
 self.addEventListener("activate", function (event) {
   event.waitUntil(
     caches.keys().then(function (keys) {
-      return Promise.all(keys.filter(function (k) { return k !== CACHE; })
+      /* 같은 출처(github.io)에 11개 앱이 함께 살아서, 다른 앱의 캐시는 절대 지우지 않는다. */
+      return Promise.all(keys.filter(function (k) { return k.indexOf("thenus-") === 0 && k !== CACHE; })
         .map(function (k) { return caches.delete(k); }));
     }).then(function () { return self.clients.claim(); })
   );

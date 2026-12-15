@@ -1,5 +1,5 @@
 /* 그때우리 (ThenUs) — installable offline shell (own service worker, scope ./) */
-const CACHE = "thenus-v15-i1212d";
+const CACHE = "thenus-v15-i1212d-u1215";
 const CORE = [
   "./icon-install.js",
   "./",
@@ -84,4 +84,10 @@ self.addEventListener("fetch", function (event) {
       return hit || network;
     })
   );
+});
+
+/* 🔄 새 버전 즉시 반영 (2026-12-15a) — 페이지의 「업데이트 받기」가 SKIP_WAITING 을 보내면
+   대기 상태를 건너뛰고 바로 활성화한다. (아이콘은 그대로, 화면만 새 버전으로) */
+self.addEventListener("message", function (e) {
+  if (e.data && e.data.type === "SKIP_WAITING") self.skipWaiting();
 });

@@ -1,5 +1,5 @@
 /* 그때우리 (ThenUs) — installable offline shell (own service worker, scope ./) */
-const CACHE = "thenus-v15-i1212d-u1216p";
+const CACHE = "thenus-v15-i1212d-u1227a";
 const CORE = [
   "./icon-install.js",
   "./",
